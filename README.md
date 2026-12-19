@@ -72,6 +72,7 @@ Betik sırasıyla bağımlılıkları kontrol eder, `app\generate_icons.py` ile 
 - **Arayüz dili:** Masaüstü pencereleri ve tarayıcı eklentisi arayüzü Türkçedir.
 
 </details>
+
 ## Lisans ve Sorumluluk Reddi
 
 Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
