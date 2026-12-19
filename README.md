@@ -72,3 +72,8 @@ Betik sırasıyla bağımlılıkları kontrol eder, `app\generate_icons.py` ile 
 - **Arayüz dili:** Masaüstü pencereleri ve tarayıcı eklentisi arayüzü Türkçedir.
 
 </details>
+## Lisans ve Sorumluluk Reddi
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+
+StreamCapture; `yt-dlp` ve `ffmpeg`/`ffprobe` araçlarını yerel olarak kullanan bağımsız bir arayüzdür ve herhangi bir yayın platformuyla bağlantılı değildir. Yazılım yalnızca kullanıcının kaydetme hakkına sahip olduğu içeriklerin kişisel ve yasal kullanımı için sunulmaktadır. Uygulamanın kullanımından doğabilecek her türlü sorumluluk kullanıcıya aittir; proje olduğu gibi (*as is*) sağlanır ve herhangi bir garanti verilmez.
