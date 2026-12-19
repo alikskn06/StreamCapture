@@ -1,0 +1,45 @@
+# Derleme / paketleme ciktilari
+build/
+dist/
+Output/
+*.spec
+*.exe
+*.msi
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Gunluk ve gecici dosyalar
+*.log
+*.tmp*
+*.bak
+
+# Arsivler (yedekler)
+*.zip
+*.7z
+*.rar
+
+# Medya dosyalari (kayitlar, test dosyalari)
+*.mp4
+*.mkv
+*.webm
+*.ts
+*.mp3
+*.m4a
+# Pakete gomulen ses varliklari (--add-data "app\assets;assets")
+!app/assets/**/*.mp3
+!app/assets/**/*.m4a
+
+# Yerel yapilandirma / ortam
+config.json
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

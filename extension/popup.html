@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>StreamCapture</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="app-title">StreamCapture</span>
+    <span id="statusBadge" class="badge status-checking">Kontrol ediliyor...</span>
+  </header>
+
+  <main class="content">
+    <div class="action-row">
+      <button id="btnFetchPage" class="btn btn-accent btn-grow">Bu Sayfanın Kalitelerini Getir</button>
+      <button id="btnClear" class="btn btn-small">Temizle</button>
+    </div>
+    <div id="streamList" class="stream-list"></div>
+  </main>
+
+  <footer class="footer">
+    <div id="toast" class="toast"></div>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

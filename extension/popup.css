@@ -1,0 +1,284 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 400px;
+  background: #1e1e1e;
+  color: #e6e6e6;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #252526;
+  border-bottom: 1px solid #333337;
+}
+
+.app-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e6e6e6;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.status-ok {
+  background: #2ea043;
+}
+
+.status-off {
+  background: #da3633;
+}
+
+.status-checking {
+  background: #555555;
+}
+
+.content {
+  padding: 12px;
+}
+
+.action-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.btn-grow {
+  flex: 1;
+}
+
+.btn {
+  background: #3a3a3d;
+  color: #e6e6e6;
+  border: 1px solid #4a4a4d;
+  border-radius: 5px;
+  padding: 7px 12px;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #4a4a4d;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.btn-accent {
+  background: #0e639c;
+  border-color: #0e639c;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-accent:hover {
+  background: #1177bb;
+}
+
+.btn-small {
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.stream-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 330px;
+  overflow-y: auto;
+}
+
+.empty {
+  background: #252526;
+  border: 1px dashed #3c3c40;
+  border-radius: 6px;
+  padding: 12px 10px;
+  color: #a0a0a0;
+  font-size: 11px;
+  text-align: center;
+}
+
+.stream-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #252526;
+  border: 1px solid #333337;
+  border-radius: 6px;
+  padding: 10px;
+  min-width: 0;
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.stream-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e6e6e6;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stream-badge {
+  flex: none;
+  background: #0e639c;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 1px 6px;
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.card-actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.card-url {
+  font-size: 10px;
+  color: #a0a0a0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.quality-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quality-note {
+  font-size: 10px;
+  color: #a0a0a0;
+  padding: 4px 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.quality-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #2d2d30;
+  border: 1px solid #3a3a3d;
+  border-radius: 5px;
+  padding: 5px 8px;
+  min-width: 0;
+}
+
+.quality-label {
+  flex: none;
+  min-width: 64px;
+  max-width: 96px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e6e6e6;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quality-detail {
+  flex: 1;
+  min-width: 0;
+  font-size: 10px;
+  color: #a0a0a0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quality-download {
+  flex: none;
+  background: #0e639c;
+  border-color: #0e639c;
+  color: #ffffff;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.quality-download:hover {
+  background: #1177bb;
+}
+
+.footer {
+  padding: 0 12px 10px 12px;
+  min-height: 22px;
+}
+
+.toast {
+  font-size: 11px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  background: #252526;
+  color: #e6e6e6;
+  opacity: 0;
+  transition: opacity 0.15s ease-in-out;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.toast.visible {
+  opacity: 1;
+}
+
+.toast-ok {
+  border-color: #2ea043;
+  color: #7ee787;
+}
+
+.toast-error {
+  border-color: #da3633;
+  color: #ff8b8b;
+}

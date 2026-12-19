@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "StreamCapture",
+  "version": "2.0.0",
+  "description": "Yayın (.m3u8/.mpd) ve sayfa linklerini yerel StreamCapture uygulamasına gönderir.",
+  "permissions": ["webRequest", "tabs", "activeTab", "storage"],
+  "host_permissions": ["<all_urls>", "http://127.0.0.1:8765/*"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "StreamCapture",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
